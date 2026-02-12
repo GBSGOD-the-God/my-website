@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HTML5 Annual</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="script.js"></script>
+</head>
+
+<body>
+
+<!-- ================= LOADER ================= -->
+<div id="loader">
+    <div class="loader-inner">
+        <h1 class="loader-title">HTML5 Annual Project</h1>
+        <div class="progress-bar">
+            <div class="progress"></div>
+        </div>
+    </div>
+</div>
+
+<!-- Background Particles -->
+<div class="particles"></div>
+
+<!-- ================= NAVBAR ================= -->
+<header>
+<nav class="navbar">
+<div class="logo">HTML5 Annual</div>
+<ul>
+<li><a href="#images">Images</a></li>
+<li><a href="#links">Linking</a></li>
+<li><a href="#media">Media</a></li>
+<li><a href="#forms">Forms</a></li>
+<li><a href="#extras">Extras</a></li>
+</ul>
+</nav>
+</header>
+
+<main>
+
+<!-- ================= IMAGES ================= -->
+<section id="images" class="section reveal images-section">
+<h1>Images</h1>
+
+<p class="para">
+Today we are going to use images tag in <span class="code">&lt;img&gt;</span> tag(empty tag) to have images in our webpage with various attributes.
+</p>
+
+<img src="channel-1.jpeg" width="50%" height="50%" alt="image of a man">
+</section>
+
+<!-- ================= LINKS ================= -->
+<section id="links" class="section reveal links-section">
+<h1>Linking</h1>
+
+<p class="para">
+there are two types of linking in HTML5, Intralinking and Interlinking. 
+Intralinking is in the same webpage used to help the user to reach different sections of the same page faster using hyperlinks. 
+Interlinking is the process of linking one webpage to another. it can be within the same website or some other website. it helps
+the user to reach info much faster and without too much clutter improving the overall connectivity.
+</p>
+
+<h3>Intralinking</h3>
+<div class="link-box">
+<a href="#section1">Jump to Section 1</a>
+<a href="#section2">Jump to Section 2</a>
+</div>
+
+<h2 id="section1">Section 1 Title</h2>
+<p>This is the content of the first section.</p>
+
+<h2 id="section2">Section 2 Title</h2>
+<p>This is the content of the second section.</p>
+
+<h3>Interlinking</h3>
+<div class="link-box">
+<a href="https://www.google.com" target="_blank">Click to visit Google.</a>
+<a href="https://playvalorant.com/en-gb/" target="_blank">Click to visit the official website of VALORANT.</a>
+</div>
+
+<p>
+This also contained the example of Anchor Tags. The tags which are used for creating Hyperlink (containter tage) it has a Hypertext Reference attribute allowing
+for linking when creating external linking. Target which has - _blank (opens the webpage in a new window), _parent (opens in the webpage in the parent window.),
+_self(opens the wepage in the current window), and _top(opens the webpage in the topmost window of all the tabs).
+</p>
+</section>
+
+<!-- ================= MEDIA ================= -->
+<section id="media" class="section reveal media-section">
+<h1>Audio & Video</h1>
+
+<p class="para">
+Audio tag and Video tag allows us to add media to a website to a website. we use the src attribute for identifying the correct media source 
+and includes "control" attribute to allow users to play,pause or control the media. Autoplay Attribute is a boolean attribute which plays the video automatically
+as soon as the page loads while control atribute allows the user to have control over the video and how or when its played. 
+</p>
+
+<h3>Audio</h3>
+<audio src="u_bavhak70wu-donesound-330986.mp3" controls></audio>
+
+<h3>Video</h3>
+<video src="1.mp4" controls width="500"></video>
+</section>
+
+<!-- ================= FORMS ================= -->
+<section id="forms" class="section reveal forms-section">
+<h1>FORMS</h1>
+
+<p class="para">
+In HTML5, forms are basically User input areas where the user can submit feedbacks, give details, or simply just enter 
+data. HTML5 makes it easy to code a basic form with various elements like textboxes, radio buttons, drop-down menus, checkboxes, 
+passwords, lists, comboboxes etc. FORM tage is a container tag to create a boundary for the form code. 
+</p>
+
+<form class="styled-form">
+
+<label>Username (text):</label>
+<input type="text" placeholder="username">
+
+<label>Password (password):</label>
+<input type="password">
+
+<label>Hobbies (checkbox):</label>
+<label><input type="checkbox"> Reading</label>
+<label><input type="checkbox"> Gaming</label>
+<label><input type="checkbox"> Sports</label>
+
+<label>Gender (radio):</label>
+<label><input type="radio" name="gender"> Male</label>
+<label><input type="radio" name="gender"> Female</label>
+<label><input type="radio" name="gender"> Other</label>
+
+<input type="button" value="Click Me (button)" onclick="alert('Button clicked!')">
+<input type="submit" value="Submit Form">
+<input type="reset" value="Reset Form">
+
+</form>
+</section>
+
+<!-- ================= EXTRAS ================= -->
+<section id="extras" class="section reveal extras-section">
+<h1>Datalist, Select & Textarea</h1>
+
+<label>Choose your browser from the list:</label>
+<input list="browsers">
+<datalist id="browsers">
+<option value="Edge">
+<option value="Firefox">
+<option value="Chrome">
+<option value="Opera">
+<option value="Safari">
+</datalist>
+
+<h3>Combo box</h3>
+<select>
+<option>Apple</option>
+<option>Banana</option>
+<option>Orange</option>
+<option>Mango</option>
+</select>
+
+<h3>Textarea</h3>
+<textarea rows="4" cols="50">
+Enter your message here...
+</textarea>
+
+</section>
+
+<footer>
+<p>with this Annual syllabus of computer in HTML5 ends.</p>
+</footer>
+
+</main>
+</body>
+</html>
